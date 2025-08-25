@@ -1,5 +1,5 @@
 Welcome to the Mari implementation wiki! 
 
-- Here you will learn how to use Mari: download, flash, run, etc.
+- To learn how to run a Mari network on your computer, see the [Getting Started](https://github.com/DotBots/mari/wiki/Getting-started) page. 
 - To learn how Mari works under the hood, go instead to the [Mari Confluence space](https://crystalfree.atlassian.net/wiki/spaces/Mari/overview?homepageId=3309044104).
 
