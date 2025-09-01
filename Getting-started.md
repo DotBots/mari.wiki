@@ -11,7 +11,7 @@ Hardware requirements:
 - USB cables to connect the nRFs to your computer
 
 
-**1- Install dependency packages**
+##1- Install dependency packages
 
 The source code of the different applications available in this repository can be built using SEGGER Embedded Studio for ARM. In SEGGER embedded studio, use the package manager (available in menu Tools > Package manager) to install the CMSIS 5 CMSIS-CORE,CMSIS 5 CMSIS-DSP and nRF packages.
 
@@ -22,11 +22,11 @@ You should see these packages in Tools > Show Installed Packages.
 <img width="949" height="198" alt="Screenshot from 2025-08-14 17-44-53" src="https://github.com/user-attachments/assets/db310fe5-7823-4d34-9f3c-8273b2898fda" />
 
 
-**2- Install the repository**
+##2- Install the repository**
 
 Clone or download this repository on your computer.
 
-**3- Setting up the gateway**
+##3- Setting up the gateway**
 
 1- Connect the gateway to your computer using USB Cable and turn it on
 
@@ -67,7 +67,7 @@ Clone or download this repository on your computer.
 
   - Flash the project using target > download 03app_gateway_net
 
-  **4- Setting up the nodes**
+  ##4- Setting up the nodes
   
   1- Connect the node to your computer using USB Cable and turn it on
 
