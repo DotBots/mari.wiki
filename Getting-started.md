@@ -1,5 +1,4 @@
-
-## Running a Mari network on your computer
+### Running a Mari network on your computer
 
 Hardware requirements:
 
