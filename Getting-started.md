@@ -34,7 +34,7 @@ Clone or download this repository on your computer.
 
   -  Open mari/mari-gateway-app-nrf5340dk.emProject in segger
 
-  -  Double click on the project 03app_gateway_net to make it active 
+  -  Double click on the project 03app_gateway_app to make it active 
 
   -  Connect the gateway using  Target > connect j-link
 
