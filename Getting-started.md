@@ -49,13 +49,13 @@ Clone or download this repository on your computer.
     In main.c, change this line to
     
     ```
-    mari_init(MARI_GATEWAY, MARI_NET_ID_DEFAULT, schedule_app, &_mari_event_callback);
+    #define MARI_APP_NET_ID MARI_NET_ID_DEFAULT
     ```
     
     to
    
     ``` 
-    mari_init(MARI_GATEWAY, your_assigned_net_id, schedule_app, &_mari_event_callback);
+    #define MARI_APP_NET_ID your_assigned_net_id
     ```
      
     else pass this step
@@ -80,13 +80,13 @@ Clone or download this repository on your computer.
       In main.c, change this line to
 
       ```
-      mari_init(MARI_NODE, MARI_NET_ID_PATTERN_ANY, schedule, event_callback);
+      #define MARI_APP_NET_ID MARI_NET_ID_DEFAULT
       ```
       
       to
      
       ``` 
-      mari_init(MARI_NODE, your_assigned_net_id, schedule, event_callback);
+      #define MARI_APP_NET_ID your_assigned_net_id
       ```
        
       else pass this step
