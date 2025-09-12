@@ -48,13 +48,13 @@ Clone or download this repository on your computer.
 
     In main.c, change this line to
     
-    ```
+    ```c
     #define MARI_APP_NET_ID MARI_NET_ID_DEFAULT
     ```
     
     to
    
-    ``` 
+    ```c
     #define MARI_APP_NET_ID your_assigned_net_id
     ```
      
@@ -79,13 +79,13 @@ Clone or download this repository on your computer.
   
       In main.c, change this line to
 
-      ```
+      ```c
       #define MARI_APP_NET_ID MARI_NET_ID_DEFAULT
       ```
       
       to
      
-      ``` 
+      ```c
       #define MARI_APP_NET_ID your_assigned_net_id
       ```
        
